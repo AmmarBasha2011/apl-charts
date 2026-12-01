@@ -1,0 +1,12 @@
+{
+  "name": "charts",
+  "version": "1.0.0",
+  "title": "مكتبة charts: رسوم بيانية بسيطة بالعربي (SVG)",
+  "description": "رسم أعمدة وخطوط ودوائر نسبية بأسماء عربية، ناتج SVG من غير أي حزم خارجية.",
+  "entry": "charts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": ["apl", "arabic", "charts", "svg"],
+  "homepage": "https://github.com/AmmarBasha2011/apl-charts"
+}
